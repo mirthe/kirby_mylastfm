@@ -2,6 +2,12 @@
 
 This plugin allows you to show recent tracks and albums for a Last.fm account on your Kirby site
 
+## Update
+
+From the 1st December 2026, holding a Last.fm API key will require a Last.fm Pro subscription. Creating a new key will require a Pro account, and existing keys without it will stop working until you subscribe.
+
+https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030
+
 ## Git submodule
 
 ```
