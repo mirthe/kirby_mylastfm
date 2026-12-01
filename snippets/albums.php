@@ -1,7 +1,7 @@
 <?php include('getalbums.php'); ?>
 
 <div class="grid">
-<?php foreach($rss->topalbums->album as $item): ?>
+<?php foreach($rss->topalbums->album ?? [] as $item): ?>
 
     <div class="block block--album">
 

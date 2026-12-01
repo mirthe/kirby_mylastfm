@@ -2,7 +2,7 @@
 
 <div class="grid">
 <?php $counter = 0;
-foreach($rss->recenttracks->track as $item):
+foreach($rss->recenttracks->track ?? [] as $item):
   if ($counter == $limit) {break;} ?>
       
       <div class="block block--compact block--track">

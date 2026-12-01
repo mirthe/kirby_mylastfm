@@ -2,7 +2,7 @@
 include('ago.php'); ?>
 
 <div class="grid">
-<?php foreach($rss->recenttracks->track as $item): ?>
+<?php foreach($rss->recenttracks->track ?? [] as $item): ?>
 
     <div class="block block--track">
 

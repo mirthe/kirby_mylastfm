@@ -1,7 +1,7 @@
 <?php include('getartists.php'); ?>
 
 <div class="grid">
-<?php foreach($rss->topartists->artist as $item): ?>
+<?php foreach($rss->topartists->artist ?? [] as $item): ?>
 
     <?php
         // get image from Wikipedia. Last.fm is not offering one for bands.

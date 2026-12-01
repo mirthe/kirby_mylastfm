@@ -3,7 +3,7 @@ include('ago.php'); ?>
 
 <dl class="tracks-list">
 <?php $counter = 0;
-foreach($rss->recenttracks->track as $item):
+foreach($rss->recenttracks->track ?? [] as $item):
   if ($counter == $limit) {break;} ?>
     <dt>
           <a href="<?= $item->url ?>"><?= $item->name ?></a> 
